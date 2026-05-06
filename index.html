@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio de desarrollo frontend — José A. Scanio" />
+    <title>José A. Scanio — Frontend Developer</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+
+    <!-- ─── HEADER ─────────────────────────────────────────── -->
+    <header class="header">
+      <div class="wrapper header__inner">
+        <a href="/" class="header__name" aria-label="José A. Scanio — inicio">
+          joseascaniov
+        </a>
+        <nav class="header__social" aria-label="Redes sociales">
+          <a href="https://github.com/JoseAC1999" class="header__social-link" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" aria-hidden="true" focusable="false">
+              <path fill-rule="evenodd" d="M12.304 0C5.506 0 0 5.506 0 12.304c0 5.444 3.522 10.042 8.413 11.672.615.108.845-.261.845-.584 0-.292-.015-1.261-.015-2.291-3.091.569-3.891-.754-4.137-1.446-.138-.354-.738-1.446-1.261-1.738-.43-.23-1.046-.8-.016-.815.97-.015 1.661.892 1.892 1.261 1.107 1.86 2.876 1.338 3.584 1.015.107-.8.43-1.338.784-1.646-2.738-.307-5.598-1.368-5.598-6.075 0-1.338.477-2.446 1.26-3.307-.122-.308-.553-1.569.124-3.261 0 0 1.03-.323 3.383 1.26.985-.276 2.03-.415 3.076-.415 1.046 0 2.092.139 3.076.416 2.353-1.6 3.384-1.261 3.384-1.261.676 1.691.246 2.952.123 3.26.784.861 1.26 1.953 1.26 3.307 0 4.721-2.875 5.767-5.613 6.074.446.385.83 1.123.83 2.277 0 1.645-.015 2.968-.015 3.383 0 .323.231.708.846.584a12.324 12.324 0 0 0 8.382-11.672C24.607 5.506 19.101 0 12.304 0Z"/>
+            </svg>
+          </a>
+          <a href="#" class="header__social-link" aria-label="Frontend Mentor" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true" focusable="false">
+              <path fill-rule="evenodd" d="M13.083 2.042v13.735a.75.75 0 0 1-1.5 0V2.042a.75.75 0 0 1 1.5 0ZM2.667 20.5a.75.75 0 0 1 .75-.75h17.166a.75.75 0 0 1 0 1.5H3.417a.75.75 0 0 1-.75-.75Zm21.111-16.22a.75.75 0 0 1 .283.583v8.052a.75.75 0 0 1-.614.737l-6.455 1.148a.75.75 0 1 1-.263-1.477l5.832-1.037V5.233l-5.832 2.601a.75.75 0 1 1-.608-1.367l6.455-2.879a.75.75 0 0 1 1.202.693Z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/joseascaniov" class="header__social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" aria-hidden="true" focusable="false">
+              <path d="M5.551 3.304c-1.14 0-2.067.926-2.067 2.064 0 1.14.928 2.066 2.067 2.066a2.066 2.066 0 0 0 0-4.13ZM3.767 8.998v11.453h3.562L7.33 8.998H3.767Zm5.798 0V20.45l3.554.002.002-5.668c0-1.454.253-2.941 2.132-2.941 1.851 0 1.851 1.755 1.851 3.036v5.572l3.562.001v-6.282c0-3.091-.669-5.173-4.073-5.173-1.64 0-2.76.901-3.214 1.754h-.048V8.998H9.565Zm-5.798 0"/>
+            </svg>
+          </a>
+          <a href="#" class="header__social-link" aria-label="Twitter" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" aria-hidden="true" focusable="false">
+              <path d="M23.492 2.705a9.563 9.563 0 0 1-2.742.751 4.788 4.788 0 0 0 2.1-2.643 9.536 9.536 0 0 1-3.033 1.159 4.778 4.778 0 0 0-8.14 4.357 13.564 13.564 0 0 1-9.844-4.99 4.774 4.774 0 0 0-.646 2.4 4.778 4.778 0 0 0 2.124 3.977 4.755 4.755 0 0 1-2.163-.595v.06a4.779 4.779 0 0 0 3.83 4.683 4.803 4.803 0 0 1-2.158.082 4.783 4.783 0 0 0 4.464 3.316 9.586 9.586 0 0 1-5.937 2.046 9.72 9.72 0 0 1-1.139-.066 13.52 13.52 0 0 0 7.321 2.146c8.784 0 13.59-7.28 13.59-13.59 0-.207-.005-.413-.015-.618a9.705 9.705 0 0 0 2.388-2.474Z"/>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ─── HERO ───────────────────────────────────────────── -->
+    <section class="hero" aria-label="Presentación">
+      <div class="wrapper hero__wrapper">
+
+        <!-- Decorative patterns -->
+        <img src="./assets/images/pattern-rings.svg" alt="" aria-hidden="true" class="hero__rings" />
+        <img src="./assets/images/pattern-circle.svg" alt="" aria-hidden="true" class="hero__circle" />
+
+        <!-- Profile image -->
+        <picture class="hero__picture">
+          <source srcset="./assets/images/image-profile-desktop.webp" media="(min-width: 62.5em)" />
+          <source srcset="./assets/images/image-profile-tablet.webp" media="(min-width: 37.5em)" />
+          <img
+            src="./assets/images/image-profile-mobile.webp"
+            alt="Foto de perfil de José A. Scanio"
+            class="hero__img"
+            width="174"
+            height="383"
+          />
+        </picture>
+
+        <!-- Text content -->
+        <div class="hero__text">
+          <h1 class="hero__heading">
+            Nice to<br />meet you!<br />I'm <span class="hero__name">José Scanio.</span>
+          </h1>
+          <p class="hero__desc">
+            Desarrollador frontend basado en España, apasionado por crear interfaces accesibles y atractivas que los usuarios adoran.
+          </p>
+          <a href="#contact" class="link-underline">Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS ─────────────────────────────────────────── -->
+    <section class="skills" aria-label="Habilidades técnicas">
+      <div class="wrapper">
+        <ul class="skills__grid">
+          <li class="skills__item">
+            <h2 class="skills__name">HTML</h2>
+            <p class="skills__exp">4 años de experiencia</p>
+          </li>
+          <li class="skills__item">
+            <h2 class="skills__name">CSS</h2>
+            <p class="skills__exp">4 años de experiencia</p>
+          </li>
+          <li class="skills__item">
+            <h2 class="skills__name">JavaScript</h2>
+            <p class="skills__exp">3 años de experiencia</p>
+          </li>
+          <li class="skills__item">
+            <h2 class="skills__name">Accesibilidad</h2>
+            <p class="skills__exp">2 años de experiencia</p>
+          </li>
+          <li class="skills__item">
+            <h2 class="skills__name">React</h2>
+            <p class="skills__exp">2 años de experiencia</p>
+          </li>
+          <li class="skills__item">
+            <h2 class="skills__name">Sass</h2>
+            <p class="skills__exp">2 años de experiencia</p>
+          </li>
+        </ul>
+        <img src="./assets/images/pattern-rings.svg" alt="" aria-hidden="true" class="skills__rings" />
+      </div>
+    </section>
+
+    <!-- ─── PROJECTS ───────────────────────────────────────── -->
+    <section class="projects" aria-label="Proyectos">
+      <div class="wrapper">
+        <div class="projects__header">
+          <h2 class="section-heading">Proyectos</h2>
+          <a href="#contact" class="link-underline">Contáctame</a>
+        </div>
+
+        <ul class="projects__grid">
+
+          <li class="projects__item">
+            <div class="projects__img-wrap">
+              <picture>
+                <source srcset="./assets/images/thumbnail-project-1-large.webp" media="(min-width: 62.5em)" />
+                <img src="./assets/images/thumbnail-project-1-small.webp" alt="Design portfolio" class="projects__img" />
+              </picture>
+              <div class="projects__overlay" aria-hidden="true">
+                <a href="#" class="link-underline">Ver proyecto</a>
+                <a href="#" class="link-underline">Ver código</a>
+              </div>
+            </div>
+            <h3 class="projects__title">Design Portfolio</h3>
+            <p class="projects__tags">
+              <span>HTML</span><span>CSS</span>
+            </p>
+            <div class="projects__links projects__links--mobile" aria-hidden="true">
+              <a href="#" class="link-underline">Ver proyecto</a>
+              <a href="#" class="link-underline">Ver código</a>
+            </div>
+          </li>
+
+          <li class="projects__item">
+            <div class="projects__img-wrap">
+              <picture>
+                <source srcset="./assets/images/thumbnail-project-2-large.webp" media="(min-width: 62.5em)" />
+                <img src="./assets/images/thumbnail-project-2-small.webp" alt="E-learning landing page" class="projects__img" />
+              </picture>
+              <div class="projects__overlay" aria-hidden="true">
+                <a href="#" class="link-underline">Ver proyecto</a>
+                <a href="#" class="link-underline">Ver código</a>
+              </div>
+            </div>
+            <h3 class="projects__title">E-Learning Landing Page</h3>
+            <p class="projects__tags">
+              <span>HTML</span><span>CSS</span>
+            </p>
+            <div class="projects__links projects__links--mobile" aria-hidden="true">
+              <a href="#" class="link-underline">Ver proyecto</a>
+              <a href="#" class="link-underline">Ver código</a>
+            </div>
+          </li>
+
+          <li class="projects__item">
+            <div class="projects__img-wrap">
+              <picture>
+                <source srcset="./assets/images/thumbnail-project-3-large.webp" media="(min-width: 62.5em)" />
+                <img src="./assets/images/thumbnail-project-3-small.webp" alt="Todo web app" class="projects__img" />
+              </picture>
+              <div class="projects__overlay" aria-hidden="true">
+                <a href="#" class="link-underline">Ver proyecto</a>
+                <a href="#" class="link-underline">Ver código</a>
+              </div>
+            </div>
+            <h3 class="projects__title">Todo Web App</h3>
+            <p class="projects__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </p>
+            <div class="projects__links projects__links--mobile" aria-hidden="true">
+              <a href="#" class="link-underline">Ver proyecto</a>
+              <a href="#" class="link-underline">Ver código</a>
+            </div>
+          </li>
+
+          <li class="projects__item">
+            <div class="projects__img-wrap">
+              <picture>
+                <source srcset="./assets/images/thumbnail-project-4-large.webp" media="(min-width: 62.5em)" />
+                <img src="./assets/images/thumbnail-project-4-small.webp" alt="Entertainment web app" class="projects__img" />
+              </picture>
+              <div class="projects__overlay" aria-hidden="true">
+                <a href="#" class="link-underline">Ver proyecto</a>
+                <a href="#" class="link-underline">Ver código</a>
+              </div>
+            </div>
+            <h3 class="projects__title">Entertainment Web App</h3>
+            <p class="projects__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </p>
+            <div class="projects__links projects__links--mobile" aria-hidden="true">
+              <a href="#" class="link-underline">Ver proyecto</a>
+              <a href="#" class="link-underline">Ver código</a>
+            </div>
+          </li>
+
+          <li class="projects__item">
+            <div class="projects__img-wrap">
+              <picture>
+                <source srcset="./assets/images/thumbnail-project-5-large.webp" media="(min-width: 62.5em)" />
+                <img src="./assets/images/thumbnail-project-5-small.webp" alt="Memory game" class="projects__img" />
+              </picture>
+              <div class="projects__overlay" aria-hidden="true">
+                <a href="#" class="link-underline">Ver proyecto</a>
+                <a href="#" class="link-underline">Ver código</a>
+              </div>
+            </div>
+            <h3 class="projects__title">Memory Game</h3>
+            <p class="projects__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </p>
+            <div class="projects__links projects__links--mobile" aria-hidden="true">
+              <a href="#" class="link-underline">Ver proyecto</a>
+              <a href="#" class="link-underline">Ver código</a>
+            </div>
+          </li>
+
+          <li class="projects__item">
+            <div class="projects__img-wrap">
+              <picture>
+                <source srcset="./assets/images/thumbnail-project-6-large.webp" media="(min-width: 62.5em)" />
+                <img src="./assets/images/thumbnail-project-6-small.webp" alt="Art gallery website" class="projects__img" />
+              </picture>
+              <div class="projects__overlay" aria-hidden="true">
+                <a href="#" class="link-underline">Ver proyecto</a>
+                <a href="#" class="link-underline">Ver código</a>
+              </div>
+            </div>
+            <h3 class="projects__title">Art Gallery Website</h3>
+            <p class="projects__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </p>
+            <div class="projects__links projects__links--mobile" aria-hidden="true">
+              <a href="#" class="link-underline">Ver proyecto</a>
+              <a href="#" class="link-underline">Ver código</a>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ────────────────────────────────────────── -->
+    <section class="contact bg-less-dark" id="contact" aria-label="Formulario de contacto">
+      <div class="wrapper contact__inner">
+
+        <img src="./assets/images/pattern-rings.svg" alt="" aria-hidden="true" class="contact__rings" />
+
+        <div class="contact__text">
+          <h2 class="section-heading">Contáctame</h2>
+          <p class="contact__desc">
+            Estoy siempre abierto a nuevas oportunidades, así que si tienes una pregunta o simplemente quieres saludar, ¡mi bandeja de entrada está abierta!
+          </p>
+        </div>
+
+        <form class="contact__form" id="contact-form" novalidate>
+          <div class="contact__control" id="ctrl-name">
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Nombre"
+              aria-label="Nombre"
+              autocomplete="name"
+            />
+            <span class="contact__error" aria-live="polite"></span>
+            <img src="./assets/images/icon-invalid.svg" alt="" aria-hidden="true" class="contact__error-icon" />
+          </div>
+          <div class="contact__control" id="ctrl-email">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email"
+              aria-label="Correo electrónico"
+              autocomplete="email"
+            />
+            <span class="contact__error" aria-live="polite"></span>
+            <img src="./assets/images/icon-invalid.svg" alt="" aria-hidden="true" class="contact__error-icon" />
+          </div>
+          <div class="contact__control" id="ctrl-message">
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Mensaje"
+              aria-label="Mensaje"
+              rows="5"
+            ></textarea>
+            <span class="contact__error" aria-live="polite"></span>
+            <img src="./assets/images/icon-invalid.svg" alt="" aria-hidden="true" class="contact__error-icon" />
+          </div>
+          <button type="submit" class="link-underline contact__submit">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ─────────────────────────────────────────── -->
+    <footer class="footer bg-less-dark">
+      <div class="wrapper footer__inner">
+        <a href="/" class="footer__name" aria-label="José A. Scanio — inicio">
+          joseascaniov
+        </a>
+        <nav class="footer__social" aria-label="Redes sociales">
+          <a href="https://github.com/JoseAC1999" class="header__social-link" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" aria-hidden="true" focusable="false">
+              <path fill-rule="evenodd" d="M12.304 0C5.506 0 0 5.506 0 12.304c0 5.444 3.522 10.042 8.413 11.672.615.108.845-.261.845-.584 0-.292-.015-1.261-.015-2.291-3.091.569-3.891-.754-4.137-1.446-.138-.354-.738-1.446-1.261-1.738-.43-.23-1.046-.8-.016-.815.97-.015 1.661.892 1.892 1.261 1.107 1.86 2.876 1.338 3.584 1.015.107-.8.43-1.338.784-1.646-2.738-.307-5.598-1.368-5.598-6.075 0-1.338.477-2.446 1.26-3.307-.122-.308-.553-1.569.124-3.261 0 0 1.03-.323 3.383 1.26.985-.276 2.03-.415 3.076-.415 1.046 0 2.092.139 3.076.416 2.353-1.6 3.384-1.261 3.384-1.261.676 1.691.246 2.952.123 3.26.784.861 1.26 1.953 1.26 3.307 0 4.721-2.875 5.767-5.613 6.074.446.385.83 1.123.83 2.277 0 1.645-.015 2.968-.015 3.383 0 .323.231.708.846.584a12.324 12.324 0 0 0 8.382-11.672C24.607 5.506 19.101 0 12.304 0Z"/>
+            </svg>
+          </a>
+          <a href="#" class="header__social-link" aria-label="Frontend Mentor" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true" focusable="false">
+              <path fill-rule="evenodd" d="M13.083 2.042v13.735a.75.75 0 0 1-1.5 0V2.042a.75.75 0 0 1 1.5 0ZM2.667 20.5a.75.75 0 0 1 .75-.75h17.166a.75.75 0 0 1 0 1.5H3.417a.75.75 0 0 1-.75-.75Zm21.111-16.22a.75.75 0 0 1 .283.583v8.052a.75.75 0 0 1-.614.737l-6.455 1.148a.75.75 0 1 1-.263-1.477l5.832-1.037V5.233l-5.832 2.601a.75.75 0 1 1-.608-1.367l6.455-2.879a.75.75 0 0 1 1.202.693Z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/joseascaniov" class="header__social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" aria-hidden="true" focusable="false">
+              <path d="M5.551 3.304c-1.14 0-2.067.926-2.067 2.064 0 1.14.928 2.066 2.067 2.066a2.066 2.066 0 0 0 0-4.13ZM3.767 8.998v11.453h3.562L7.33 8.998H3.767Zm5.798 0V20.45l3.554.002.002-5.668c0-1.454.253-2.941 2.132-2.941 1.851 0 1.851 1.755 1.851 3.036v5.572l3.562.001v-6.282c0-3.091-.669-5.173-4.073-5.173-1.64 0-2.76.901-3.214 1.754h-.048V8.998H9.565Zm-5.798 0"/>
+            </svg>
+          </a>
+          <a href="#" class="header__social-link" aria-label="Twitter" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" aria-hidden="true" focusable="false">
+              <path d="M23.492 2.705a9.563 9.563 0 0 1-2.742.751 4.788 4.788 0 0 0 2.1-2.643 9.536 9.536 0 0 1-3.033 1.159 4.778 4.778 0 0 0-8.14 4.357 13.564 13.564 0 0 1-9.844-4.99 4.774 4.774 0 0 0-.646 2.4 4.778 4.778 0 0 0 2.124 3.977 4.755 4.755 0 0 1-2.163-.595v.06a4.779 4.779 0 0 0 3.83 4.683 4.803 4.803 0 0 1-2.158.082 4.783 4.783 0 0 0 4.464 3.316 9.586 9.586 0 0 1-5.937 2.046 9.72 9.72 0 0 1-1.139-.066 13.52 13.52 0 0 0 7.321 2.146c8.784 0 13.59-7.28 13.59-13.59 0-.207-.005-.413-.015-.618a9.705 9.705 0 0 0 2.388-2.474Z"/>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="./js/form.js"></script>
+  </body>
+</html>

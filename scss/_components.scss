@@ -1,0 +1,29 @@
+@use 'variables' as *;
+
+// ─── Container ─────────────────────────────────────────────
+.wrapper {
+  width: calc(100% - 2rem);
+  max-width: $container;
+  margin-inline: auto;
+
+  @media (min-width: $bp-tablet) {
+    width: calc(100% - 3.75rem);
+  }
+}
+
+// ─── Underline link / button style ─────────────────────────
+.link-underline {
+  display: inline-block;
+  @include link-underline;
+}
+
+// ─── Section heading ───────────────────────────────────────
+.section-heading {
+  @include heading-xl;
+  color: $color-white;
+}
+
+// ─── Divider line ──────────────────────────────────────────
+.bottom-border {
+  border-bottom: 1px solid $color-white;
+}

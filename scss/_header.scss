@@ -1,0 +1,68 @@
+@use 'variables' as *;
+
+.header {
+  position: relative;
+  z-index: 1;
+  margin-top: 1.25rem;
+
+  @media (min-width: $bp-tablet) {
+    margin-top: 1.875rem;
+    margin-bottom: 3.75rem;
+  }
+
+  @media (min-width: $bp-desktop) {
+    margin-bottom: 7.875rem;
+  }
+
+  &__inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem 1.5625rem;
+  }
+
+  &__name {
+    font-size: clamp(1.5rem, 1.02rem + 2.04vw, 2rem);
+    font-weight: 700;
+    line-height: 1;
+    color: $color-white;
+    text-decoration: none;
+    flex: 1 0 100%;
+    text-align: center;
+    transition: color $transition;
+
+    &:hover {
+      color: $color-accent;
+    }
+
+    @media (min-width: $bp-tablet) {
+      flex: 0 0 auto;
+      text-align: left;
+    }
+  }
+
+  &__social {
+    display: flex;
+    align-items: center;
+    gap: 1.5625rem;
+
+    @media (min-width: $bp-tablet) {
+      margin-left: auto;
+    }
+  }
+
+  &__social-link {
+    display: flex;
+    align-items: center;
+
+    svg path {
+      fill: $color-white;
+      transition: fill $transition;
+    }
+
+    &:hover svg path {
+      fill: $color-accent;
+    }
+  }
+}

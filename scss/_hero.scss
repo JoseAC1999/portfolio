@@ -1,0 +1,144 @@
+@use 'variables' as *;
+
+.hero {
+  position: relative;
+  overflow: hidden;
+
+  &__wrapper {
+    position: relative;
+    padding-block-end: 5rem;
+  }
+
+  // ─── Decorative elements ──────────────────────────────────
+  &__rings {
+    position: absolute;
+    top: 8rem;
+    left: 0;
+    translate: -60% 0;
+    width: 33.125rem;
+    z-index: 0;
+  }
+
+  &__circle {
+    position: absolute;
+    right: 0;
+    top: 16rem;
+    translate: 30% 0;
+    z-index: 2;
+  }
+
+  // ─── Profile picture ─────────────────────────────────────
+  &__picture {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 10.875rem;
+    z-index: 1;
+  }
+
+  &__img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  // ─── Text ────────────────────────────────────────────────
+  &__text {
+    position: relative;
+    z-index: 3;
+    padding-top: 20rem;
+    text-align: center;
+  }
+
+  &__heading {
+    @include heading-xl;
+    color: $color-white;
+    margin-block-end: 1.5rem;
+
+    br { display: none; }
+  }
+
+  &__name {
+    text-decoration: underline;
+    text-decoration-color: $color-accent;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 4px;
+  }
+
+  &__desc {
+    color: $color-text;
+    margin-block-end: 1.5rem;
+  }
+
+  // ─── Tablet ───────────────────────────────────────────────
+  @media (min-width: $bp-tablet) {
+    &__wrapper {
+      padding-block-end: 3.75rem;
+    }
+
+    &__rings {
+      top: 5rem;
+      translate: -40% 0;
+    }
+
+    &__circle {
+      top: 29rem;
+      right: 0;
+      translate: 0 0;
+    }
+
+    &__picture {
+      width: 20.125rem;
+    }
+
+    &__text {
+      padding-top: 0;
+      max-width: 27.8125rem;
+      text-align: left;
+    }
+
+    &__heading {
+      margin-block-end: 4.125rem;
+    }
+
+    &__desc {
+      margin-block-end: 2.125rem;
+    }
+  }
+
+  // ─── Desktop ─────────────────────────────────────────────
+  @media (min-width: $bp-desktop) {
+    &__wrapper {
+      padding-block-end: 8.25rem;
+    }
+
+    &__rings {
+      top: 8.25rem;
+      translate: -30% 0;
+    }
+
+    &__circle {
+      top: 32.5625rem;
+      right: 27.8125rem;
+    }
+
+    &__picture {
+      width: 27.8125rem;
+    }
+
+    &__text {
+      max-width: 44.375rem;
+    }
+
+    &__heading {
+      br { display: inline; }
+      margin-block-end: 2.6875rem;
+    }
+
+    &__desc {
+      max-width: 27.8125rem;
+      margin-block-end: 4.125rem;
+    }
+  }
+}
